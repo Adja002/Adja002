@@ -4,8 +4,8 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=48&center=true&vCenter=true&width=500&height=70&color=4493F8&duration=4000&lines=Hi+There!+👋;+I'm+Adja+Nene+Gueye!;" />
 </h1>
 
-- 🌱 I’m currently learning about **[Healthcare Information and Management Systems](https://www.taylorfrancis.com/books/edit/10.4324/9780429443862/cahims-review-guide-himss)**
-- 💬 Ask me about **python, Node.js, React...or anything [here](https://github.com/{Adja002}/{Adja002}/issues)**
+- 🌱 I’m currently learning about ****
+- 💬 Ask me about anything [here](https://github.com/{Adja002}/{Adja002}/issues)**
 
 ## 📬 Contact
 
@@ -23,8 +23,8 @@
 
 <br>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,r,react,nodejs,aws,azure" />
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab" />
+  <img src="https://skillicons.dev/icons?i=js,python,r,nodejs" />
+  <img src="https://skillicons.dev/icons?i=git,github" />
 </p>
 
 
