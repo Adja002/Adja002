@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/Adja002/Adja002/blob/main/Image1" width="100%" alt="Illustration of a developer coding at a desk with two monitors">
+<img src="./curious.svg" width="100%" alt="Animated night scene: someone in a blue hijab and an amber and blue hoodie points at stars that rearrange into a heart, a light bulb, speech bubbles, a book and a bubble tea">
 
 <br><br>
 
@@ -26,23 +26,22 @@
 - 💬 **Questions?** [Open an issue](https://github.com/Adja002/Adja002/issues) and ask me about anything
 
 <details>
-<summary><b>🔥 Curious what FHIR looks like? Here I am as a FHIR resource</b></summary>
+<summary><b>📄 adja.json</b></summary>
 
 <br>
 
 ```json
 {
-  "resourceType": "Practitioner",
-  "active": true,
-  "name": [{ "text": "Adja" }],
-  "qualification": [
-    { "code": { "text": "Data: Python, R" } },
-    { "code": { "text": "Dashboards: Amazon QuickSight" } },
-    { "code": { "text": "Systems: requirements gathering, process mapping (BPMN)" } },
-    { "code": { "text": "Design: Figma, usability testing, app QA" } },
-    { "code": { "text": "People: workshop facilitation, cross-functional collaboration" } },
-    { "code": { "text": "Trilingual: French, English, Wolof" } }
-  ]
+  "name": "Adja",
+  "status": "still learning",
+  "speaks": ["French", "English", "Wolof"],
+  "toolbox": {
+    "data": ["Python", "R", "Amazon QuickSight"],
+    "design": ["Figma", "usability testing", "app QA"],
+    "systems": ["requirements gathering", "process mapping (BPMN)"],
+    "people": ["workshop facilitation", "cross-functional collaboration"]
+  },
+  "curiosity": { "enabled": true, "limit": null }
 }
 ```
 
